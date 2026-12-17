@@ -24,6 +24,18 @@ I build retrieval systems, tools for AI agents and the backends around them.
 - **Data:** PostgreSQL, Qdrant, Redis, SQLite
 - **Tools:** Docker, Linux, Git, GitHub Actions, n8n
 
+<details>
+<summary><b>🎓 Certificates (5)</b></summary>
+<br>
+<table>
+<tr><td width="116" align="center"><a href="https://certificate.ithillel.ua/view/93892689"><img src="./certificates/qr-93892689.png" width="96"></a></td><td><b>Machine Learning</b><br><sub>Hillel IT School · Advanced · Excellent · 2026</sub><br>Advanced machine learning course. All homework done, average grade 99/100.<br><a href="https://certificate.ithillel.ua/view/93892689">Verify certificate →</a></td></tr>
+<tr><td width="116" align="center"><a href="https://certificate.ithillel.ua/view/88291977"><img src="./certificates/qr-88291977.png" width="96"></a></td><td><b>Artificial Intelligence for Business and Work</b><br><sub>Hillel IT School · Excellent · 2026</sub><br>Applying generative AI to business and everyday work tasks. Average grade 100/100.<br><a href="https://certificate.ithillel.ua/view/88291977">Verify certificate →</a></td></tr>
+<tr><td width="116" align="center"><a href="https://certificate.ithillel.ua/view/18077068"><img src="./certificates/qr-18077068.png" width="96"></a></td><td><b>Prompt Engineer: Complete Practical Guide</b><br><sub>Hillel IT School · 12 hours · 2025</sub><br>Practical prompting with ChatGPT, Gemini, Google AI Studio, Perplexity and NotebookLM.<br><a href="https://certificate.ithillel.ua/view/18077068">Verify certificate →</a></td></tr>
+<tr><td width="116" align="center"><a href="https://certificate.ithillel.ua/view/97399210"><img src="./certificates/qr-97399210.png" width="96"></a></td><td><b>Python Basic</b><br><sub>Hillel IT School · Excellent · 2026</sub><br>Python fundamentals. All homework done, average grade 100/100.<br><a href="https://certificate.ithillel.ua/view/97399210">Verify certificate →</a></td></tr>
+<tr><td width="116" align="center"><a href="https://certificate.ithillel.ua/view/48389563"><img src="./certificates/qr-48389563.png" width="96"></a></td><td><b>Agile Approaches to Project Management</b><br><sub>Hillel IT School · 17 hours · 2026</sub><br>Agile project management with Jira and Confluence.<br><a href="https://certificate.ithillel.ua/view/48389563">Verify certificate →</a></td></tr>
+</table>
+</details>
+
 ### Contact
 
 Open to remote AI / LLM / Python roles.

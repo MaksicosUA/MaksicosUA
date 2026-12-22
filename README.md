@@ -10,6 +10,7 @@
 
 ### Projects
 
+- **[RAG-System](https://github.com/MaksicosUA/RAG-System)**: local hybrid search over code and docs for MCP clients. Indexes source code, PDF, DOCX, Markdown, HTML, RST and plain text into one Qdrant index (BM25 + embeddings, reranking)
 - **[PK-AMS](https://github.com/MaksicosUA/PK-AMS)**: safe read/write layer and MCP server for an Obsidian knowledge vault
 - **[agent-runner](https://github.com/MaksicosUA/agent-runner)**: scheduled AI agent tasks on a local LLM: web search, answer checks, dry runs
 - **[work-route](https://github.com/MaksicosUA/work-route)**: desktop job tracker with explainable matching. Tauri, React, Rust, SQLite

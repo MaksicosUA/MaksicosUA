@@ -8,15 +8,6 @@
 
 **AI / LLM Engineer · Python Developer**
 
-I build retrieval systems, tools for AI agents and the backends around them.
-
-### Featured projects
-
-- **[RAG-System](https://github.com/MaksicosUA/RAG-System)**: local hybrid search over code and docs for MCP clients (Qdrant, BM25 + embeddings, reranking)
-- **[SeekRelay](https://github.com/MaksicosUA/SeekRelay)**: web search layer for AI agents and RAG pipelines. One async Python API over Tavily, Brave, Exa and SearXNG, with fallback, caching and a PII guard
-- **[seekrelay-mcp](https://github.com/MaksicosUA/seekrelay-mcp)**: MCP server that gives agents web search and page extraction
-- **[Mobile Finance Assistant](https://github.com/MaksicosUA/mobile-finance-assistant)**: personal finance app with a Flutter client and a FastAPI + PostgreSQL backend
-
 ### Stack
 
 - **AI:** RAG, MCP, embeddings, reranking, PyTorch

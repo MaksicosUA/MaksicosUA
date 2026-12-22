@@ -42,4 +42,4 @@ Open to remote AI / LLM / Python roles.
 
 [Telegram](https://t.me/maksicos) · [LinkedIn](https://www.linkedin.com/in/maksim-yarovyi/)
 
-[![Maksim profile views](https://u8views.com/api/v1/github/profiles/245961116/views/day-week-month-total-count.svg)](https://u8views.com/github/MaksicosUA)
+![](https://u8views.com/api/v1/github/profiles/245961116/views/pixel.svg)

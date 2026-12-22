@@ -8,6 +8,13 @@
 
 **AI / LLM Engineer · Python Developer**
 
+### Projects
+
+- **[PK-AMS](https://github.com/MaksicosUA/PK-AMS)**: safe read/write layer and MCP server for an Obsidian knowledge vault
+- **[agent-runner](https://github.com/MaksicosUA/agent-runner)**: scheduled AI agent tasks on a local LLM: web search, answer checks, dry runs
+- **[work-route](https://github.com/MaksicosUA/work-route)**: desktop job tracker with explainable matching. Tauri, React, Rust, SQLite
+- **[SeekRelay](https://github.com/MaksicosUA/SeekRelay)** + **[seekrelay-mcp](https://github.com/MaksicosUA/seekrelay-mcp)**: web search layer for AI agents. SeekRelay is one Python API over several search providers, seekrelay-mcp exposes it to agents as an MCP server
+
 ### Stack
 
 - **AI:** RAG, MCP, embeddings, reranking, PyTorch

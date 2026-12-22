@@ -18,10 +18,13 @@
 
 ### Stack
 
-- **AI:** RAG, MCP, embeddings, reranking, PyTorch
-- **Backend:** Python, FastAPI, asyncio, REST
-- **Data:** PostgreSQL, Qdrant, Redis, SQLite
-- **Tools:** Docker, Linux, Git, GitHub Actions, n8n
+<picture><source media="(prefers-color-scheme: dark)" srcset="stack/llm-dark.svg"><img src="stack/llm-light.svg" width="800" alt="LLM / Agents: RAG, Hybrid Search, Reranking, Embeddings, Qdrant, MCP, OpenAI API, Structured Outputs, Prompt Engineering, Prompt-injection Defense, Evaluation"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="stack/local-dark.svg"><img src="stack/local-light.svg" width="800" alt="Local Models: llama.cpp, Ollama, LM Studio, Aider, Self-hosted LLMs, GPU Inference"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="stack/ml-dark.svg"><img src="stack/ml-light.svg" width="800" alt="Machine Learning: PyTorch, TensorFlow, NumPy, pandas, Matplotlib, CUDA"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="stack/backend-dark.svg"><img src="stack/backend-light.svg" width="800" alt="Backend: Python, FastAPI, Pydantic, asyncio, REST API, JWT Auth, pytest, Alembic, Flutter, PyPI"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="stack/data-dark.svg"><img src="stack/data-light.svg" width="800" alt="Data: PostgreSQL, MongoDB, Redis, SQLite, SQL, Playwright, schema.org / JSON-LD, Entity Matching"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="stack/devops-dark.svg"><img src="stack/devops-light.svg" width="800" alt="DevOps: Docker, Kubernetes, Helm, Argo CD, Vault, Linux, GitHub Actions, GitLab CI"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="stack/tools-dark.svg"><img src="stack/tools-light.svg" width="800" alt="Tools: Git, Claude Code, n8n, Make, Telegram Bot API, Jira, Confluence"></picture>
 
 <details>
 <summary><b>🎓 Certificates (5)</b></summary>
@@ -39,4 +42,4 @@
 
 Open to remote AI / LLM / Python roles.
 
-[Telegram](https://t.me/maksicos)&nbsp;&nbsp;·![](https://u8views.com/api/v1/github/profiles/245961116/views/pixel.svg)&nbsp;&nbsp;[LinkedIn](https://www.linkedin.com/in/maksim-yarovyi/)
+<a href="https://t.me/maksicos"><img src="stack/telegram.svg" width="36" height="36" alt="Telegram"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/maksim-yarovyi/"><img src="stack/linkedin.svg" width="36" height="36" alt="LinkedIn"></a>![](https://u8views.com/api/v1/github/profiles/245961116/views/pixel.svg)
